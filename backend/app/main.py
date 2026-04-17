@@ -9,7 +9,7 @@ from app.routers import process, histogram, history
 
 app = FastAPI(title="DIP Lab API")
 
-allowed_origins = os.getenv("ALLOWED_ORIGINS", "http://localhost:3000").split(",")
+allowed_origins = os.getenv("ALLOWED_ORIGINS", "https://digital-image-processing-lab-nrew.vercel.app").split(",")
 
 app.add_middleware(
     CORSMiddleware,
